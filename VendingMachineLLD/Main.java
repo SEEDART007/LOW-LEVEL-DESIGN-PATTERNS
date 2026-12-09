@@ -114,7 +114,7 @@ class IdleState implements State {
 
         vm.setState(vm.selectedState);
     }
-
+    // we can add syncronized keywords before these func to prevent concurrent ops
     public void pay() {
         System.out.println("Select product first");
     }
